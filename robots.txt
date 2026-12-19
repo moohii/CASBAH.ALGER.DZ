@@ -1,0 +1,5 @@
+# CASBAH ALGER
+User-agent: *
+Allow: /
+
+Sitemap: https://casbahalgerdz.vercel.app/sitemap.xml

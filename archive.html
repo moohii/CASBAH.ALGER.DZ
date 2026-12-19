@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://casbahalgerdz.vercel.app/archive.html">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="القصبة">
+<title>البحث في الأرشيف — القصبة القلعة | CASBAH ALGER</title>
+<meta name="description" content="محرك بحث واستكشاف في أرشيف صفحة القصبة القلعة: 2030 منشورًا بين 2019 و2026 — بحث بالنص والسنة والتصنيف والتاريخ والوسائط.">
+<meta name="author" content="Mohamed EL-Amine">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="البحث في الأرشيف — القصبة القلعة · CASBAH ALGER">
+<meta name="twitter:description" content="محرك بحث واستكشاف في أرشيف صفحة القصبة القلعة: 2030 منشورًا بين 2019 و2026 — بحث بالنص والسنة والتصنيف والتاريخ والوسائط.">
+<meta name="twitter:image" content="https://casbahalgerdz.vercel.app/images/cover.jpg">
+<meta property="og:site_name" content="القصبة القلعة — CASBAH ALGER">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://casbahalgerdz.vercel.app/archive.html">
+<meta property="og:title" content="البحث في الأرشيف — القصبة القلعة · CASBAH ALGER">
+<meta property="og:description" content="محرك بحث واستكشاف في أرشيف صفحة القصبة القلعة: 2030 منشورًا بين 2019 و2026 — بحث بالنص والسنة والتصنيف والتاريخ والوسائط.">
+<meta property="og:image" content="https://casbahalgerdz.vercel.app/images/cover.jpg">
+<meta property="og:image:alt" content="القصبة القلعة — الجزائر العاصمة">
+<meta property="og:locale" content="ar_DZ">
+<meta property="og:locale:alternate" content="fr_FR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SearchResultsPage",
+  "name": "البحث في الأرشيف — القصبة القلعة · CASBAH ALGER",
+  "url": "https://casbahalgerdz.vercel.app/archive.html",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "القصبة القلعة — CASBAH ALGER",
+    "url": "https://casbahalgerdz.vercel.app/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Mohamed EL-Amine",
+    "sameAs": [
+      "https://www.facebook.com/CASBAH.ALGER.DZ"
+    ]
+  },
+  "inLanguage": [
+    "ar",
+    "fr"
+  ]
+}
+</script>
+<link rel="icon" href="images/profile.jpg">
+<meta name="theme-color" content="#0D0C0A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="phase3/archive.css?v=1">
+</head>
+<body class="archive">
+<aside class="hud" id="hud" aria-label="Weather and prayer times">
+  <button class="hud-top" id="hudToggle" type="button" aria-expanded="false">
+    <span class="hud-ic" id="wIcon" aria-hidden="true">·</span>
+    <b id="wTemp">--°</b>
+    <span class="hud-city" data-ar="الجزائر" data-fr="Alger">الجزائر</span>
+    <span class="hud-next" id="pNext"></span>
+  </button>
+  <div class="hud-times" id="pTimes" role="list"></div>
+</aside>
+<div id="progress"></div>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="index.html">
+      <img src="images/profile.jpg" alt="القصبة القلعة">
+      <span data-ar="القصبة القلعة®" data-fr="CASBAH®">القصبة القلعة®</span>
+    </a>
+    <nav>
+      <a href="index.html" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+      <a href="index.html#archive" data-ar="الأرشيف" data-fr="Archive">الأرشيف</a>
+      <a href="index.html#galerie" data-ar="المعرض" data-fr="Galerie">المعرض</a>
+      <a href="index.html#casbah" data-ar="عن الأرشيف" data-fr="À propos">عن الأرشيف</a>
+      <a href="archive.html" aria-current="page" data-ar="البحث" data-fr="Recherche">البحث</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="btnAr" class="active">AR</button>
+      <button type="button" id="btnFr">FR</button>
+    </div>
+    <button id="soundTop" class="sound-top" type="button" aria-label="Sound" title="Sound">🔇</button>
+    <span class="cta-box"><a class="btn header-cta" href="https://www.facebook.com/CASBAH.ALGER.DZ" target="_blank" rel="noopener"
+       data-ar="تابعني على فيسبوك" data-fr="Me suivre sur Facebook">تابعني على فيسبوك</a><span class="byline">By Mohamed EL-Amine</span></span>
+  </div>
+</header>
+
+<main class="arc-main" id="top">
+  <section class="arc-hero">
+    <div class="wrap">
+      <p class="label" data-ar="محرك البحث · الأرشيف الكامل" data-fr="Moteur de recherche · archive complète">محرك البحث · الأرشيف الكامل</p>
+      <h1 class="arc-title">
+        <span data-ar="ابحث في" data-fr="CHERCHEZ DANS">ابحث في</span>
+        <span data-ar="الذاكرة." data-fr="LA MÉMOIRE.">الذاكرة.</span>
+      </h1>
+      <p class="arc-sub" data-ar="بحث فوري في 2030 منشورًا بين 2019 و2026 — بالنص الأصلي والترجمة، بالسنة والتصنيف والتاريخ، مع فلترة الصور والفيديو."
+         data-fr="Recherche instantanée parmi 2030 publications de 2019 à 2026 — texte original et traduction, année, catégorie, date, images et vidéos.">
+         بحث فوري في 2030 منشورًا بين 2019 و2026 — بالنص الأصلي والترجمة، بالسنة والتصنيف والتاريخ، مع فلترة الصور والفيديو.</p>
+    </div>
+  </section>
+
+  <section class="arc-search-sec">
+    <div class="wrap">
+      <form class="arc-search" id="searchForm" role="search" onsubmit="return false">
+        <span class="sicon" aria-hidden="true">⌕</span>
+        <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"
+               data-ar="ابحث في الأرشيف" data-fr="Rechercher dans l'archive">ابحث في الأرشيف</label>
+        <input id="q" type="search" autocomplete="off" spellcheck="false"
+               placeholder="ابحث بكلمة أو عبارة… (القصبة، يونسكو، «الجملة كاملة»)"
+               data-ar-ph="ابحث بكلمة أو عبارة… (القصبة، يونسكو، «الجملة كاملة»)"
+               data-fr-ph="Rechercher un mot ou une phrase… (Casbah, UNESCO, « phrase exacte »)">
+        <button id="qClear" type="button" aria-label="مسح البحث" data-ar-aria="مسح البحث" data-fr-aria="Effacer la recherche">✕</button>
+      </form>
+
+      <div class="arc-chips" id="yearChips" role="group" aria-label="سنوات الأرشيف">
+        <button class="arc-chip active" type="button" data-year="all" data-ar="كل السنوات" data-fr="Toutes">كل السنوات</button>
+        <button class="arc-chip" type="button" data-year="2019">2019</button>
+        <button class="arc-chip" type="button" data-year="2020">2020</button>
+        <button class="arc-chip" type="button" data-year="2021">2021</button>
+        <button class="arc-chip" type="button" data-year="2022">2022</button>
+        <button class="arc-chip" type="button" data-year="2023">2023</button>
+        <button class="arc-chip" type="button" data-year="2024">2024</button>
+        <button class="arc-chip" type="button" data-year="2025">2025</button>
+        <button class="arc-chip" type="button" data-year="2026">2026</button>
+      </div>
+
+      <details class="arc-adv" id="advPanel">
+        <summary data-ar="فلاتر متقدمة" data-fr="Filtres avancés">فلاتر متقدمة</summary>
+        <div class="adv-grid">
+          <label class="adv-field">
+            <span data-ar="التصنيف" data-fr="Catégorie">التصنيف</span>
+            <select id="theme">
+              <option value="all" data-ar="كل التصنيفات" data-fr="Toutes">كل التصنيفات</option>
+              <option value="memory" data-ar="ذكريات الأماكن" data-fr="Lieux & souvenirs">ذكريات الأماكن</option>
+              <option value="quran" data-ar="قصص وعبر" data-fr="Récits & leçons">قصص وعبر</option>
+              <option value="thoughts" data-ar="خواطر وأفكار" data-fr="Réflexions">خواطر وأفكار</option>
+              <option value="history" data-ar="تاريخ القصبة" data-fr="Histoire de la Casbah">تاريخ القصبة</option>
+              <option value="ai" data-ar="ذكاء اصطناعي" data-fr="Intelligence artificielle">ذكاء اصطناعي</option>
+            </select>
+          </label>
+          <label class="adv-field">
+            <span data-ar="من تاريخ" data-fr="Du">من تاريخ</span>
+            <input id="from" type="date">
+          </label>
+          <label class="adv-field">
+            <span data-ar="إلى تاريخ" data-fr="Au">إلى تاريخ</span>
+            <input id="to" type="date">
+          </label>
+          <label class="adv-field">
+            <span data-ar="الترتيب" data-fr="Tri">الترتيب</span>
+            <select id="sort">
+              <option value="new" data-ar="الأحدث أولًا" data-fr="Plus récentes">الأحدث أولًا</option>
+              <option value="old" data-ar="الأقدم أولًا" data-fr="Plus anciennes">الأقدم أولًا</option>
+            </select>
+          </label>
+          <label class="adv-field">
+            <span data-ar="البحث في" data-fr="Chercher dans">البحث في</span>
+            <select id="scope">
+              <option value="all" data-ar="النص والترجمة والمعرّف" data-fr="Texte, traduction et ID">النص والترجمة والمعرّف</option>
+              <option value="orig" data-ar="النص الأصلي فقط" data-fr="Texte original">النص الأصلي فقط</option>
+              <option value="trans" data-ar="الترجمة فقط" data-fr="Traduction">الترجمة فقط</option>
+            </select>
+          </label>
+          <label class="adv-field">
+            <span data-ar="معرّف المنشور" data-fr="ID de publication">معرّف المنشور</span>
+            <input id="pid" type="text" placeholder="pfbid… / 1234567890" dir="ltr">
+          </label>
+          <div class="adv-field chk">
+            <input id="mImg" type="checkbox">
+            <label for="mImg" data-ar="فقط ما فيه صورة" data-fr="Avec image">فقط ما فيه صورة</label>
+          </div>
+          <div class="adv-field chk">
+            <input id="mVid" type="checkbox">
+            <label for="mVid" data-ar="فقط ما فيه فيديو" data-fr="Avec vidéo">فقط ما فيه فيديو</label>
+          </div>
+        </div>
+      </details>
+
+      <div class="arc-active" id="activeFilters"></div>
+      <p class="arc-count" id="count" aria-live="polite"></p>
+      <div class="arc-results" id="results"></div>
+      <button class="btn arc-more" id="more" type="button" data-ar="عرض المزيد" data-fr="Voir plus">عرض المزيد</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-in">
+      <div>
+        <p class="footer-logo" data-ar="القصبة القلعة®" data-fr="CASBAH®">القصبة القلعة®</p>
+        <p class="meta" style="margin-top:14px">
+          <span data-ar="ساحة الشهداء — باب الوادي" data-fr="Place des Martyrs — Bab El Oued">ساحة الشهداء — باب الوادي</span><br>
+          <span data-ar="الجزائر العاصمة، الجزائر" data-fr="Alger, Algérie">الجزائر العاصمة، الجزائر</span>
+        </p>
+      </div>
+      <p class="meta">
+        <a href="https://www.facebook.com/CASBAH.ALGER.DZ" target="_blank" rel="noopener">Facebook — @CASBAH.ALGER.DZ</a><br>
+        <span data-ar="6066 متابع · Digital Creator" data-fr="6066 abonnés · Digital Creator">6066 متابع · Digital Creator</span>
+      </p>
+    </div>
+    <div class="copy">
+      <span data-ar="© 2027 القصبة القلعة — الجزائر العاصمة" data-fr="© 2027 CASBAH — Alger">© 2027 القصبة القلعة — الجزائر العاصمة</span>
+      <span data-ar="أفكار تُروى بصوتٍ عالٍ" data-fr="Des idées racontées fort">أفكار تُروى بصوتٍ عالٍ</span>
+    </div>
+  </div>
+</footer>
+
+<!-- post detail -->
+<div class="arc-modal" id="postModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="pmMeta">
+  <div class="pm-box">
+    <button class="pm-close" id="pmClose" type="button" aria-label="إغلاق" data-ar-aria="إغلاق" data-fr-aria="Fermer">✕</button>
+    <figure class="pm-media" id="pmMedia"><img id="pmImg" alt="" loading="lazy"></figure>
+    <div class="pm-body">
+      <p class="pm-meta" id="pmMeta"><b id="pmYear"></b><span id="pmDate"></span><span id="pmTheme"></span><span id="pmId" dir="ltr"></span></p>
+      <p class="pm-label" data-ar="النص الأصلي" data-fr="Texte original">النص الأصلي</p>
+      <p class="pm-text" id="pmText" dir="rtl" lang="ar"></p>
+      <p class="pm-label" data-ar="الترجمة" data-fr="Traduction">الترجمة</p>
+      <p class="pm-trans" id="pmTrans" dir="ltr" lang="fr"></p>
+      <div class="pm-actions">
+        <a class="btn" id="pmSource" href="#" target="_blank" rel="noopener" data-ar="المصدر على فيسبوك" data-fr="Source Facebook">المصدر على فيسبوك</a>
+        <button class="btn light" id="pmCopy" type="button" data-ar="نسخ الرابط" data-fr="Copier le lien">نسخ الرابط</button>
+        <button class="btn light" id="pmShare" type="button" data-ar="مشاركة" data-fr="Partager">مشاركة</button>
+        <a class="btn light" id="pmYearPage" href="#" data-ar="صفحة السنة" data-fr="Page de l'année">صفحة السنة</a>
+      </div>
+      <p class="pm-toast" id="pmToast" aria-live="polite"></p>
+    </div>
+  </div>
+</div>
+
+<button id="menuBtn" type="button" aria-haspopup="dialog" data-ar="القائمة" data-fr="Menu">القائمة</button>
+<div id="menuOverlay" role="dialog" aria-modal="true" aria-label="Menu">
+  <button id="menuClose" type="button" data-ar="إغلاق ✕" data-fr="Fermer ✕">إغلاق ✕</button>
+  <nav class="mnav">
+    <a href="index.html" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+    <a href="archive.html" data-ar="البحث في الأرشيف" data-fr="Recherche">البحث في الأرشيف</a>
+    <a href="approach.html" data-ar="عن القصبة" data-fr="À propos">عن القصبة</a>
+    <a href="contact.html" data-ar="تواصل" data-fr="Contacts">تواصل</a>
+  </nav>
+  <div class="mtoggles">
+    <button id="lightsBtn" type="button" data-ar="الإضاءة: ليل" data-fr="Lumière : nuit">الإضاءة: ليل</button>
+    <button id="soundBtn" type="button">الصوت: مغلق</button>
+  </div>
+  <p class="mmeta">CASBAH ALGER · 2019 — 2026</p>
+</div>
+
+<script>
+  // language switch (same mechanism as the rest of the site)
+  const html = document.documentElement;
+  const btnAr = document.getElementById('btnAr');
+  const btnFr = document.getElementById('btnFr');
+  function setLang(lang){
+    html.lang = lang;
+    html.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    document.querySelectorAll('[data-ar]').forEach(el => { el.textContent = el.dataset[lang]; });
+    document.querySelectorAll('[data-ar-ph]').forEach(el => {
+      el.placeholder = lang === 'ar' ? el.dataset.arPh : el.dataset.frPh;
+    });
+    document.querySelectorAll('[data-ar-aria]').forEach(el => {
+      el.setAttribute('aria-label', lang === 'ar' ? el.dataset.arAria : el.dataset.frAria);
+    });
+    btnAr.classList.toggle('active', lang === 'ar');
+    btnFr.classList.toggle('active', lang === 'fr');
+    try { localStorage.setItem('casbah-lang', lang); } catch(e){}
+  }
+  btnAr.addEventListener('click', () => setLang('ar'));
+  btnFr.addEventListener('click', () => setLang('fr'));
+  let saved = 'ar';
+  try { saved = localStorage.getItem('casbah-lang') || 'ar'; } catch(e){}
+  if (saved === 'fr') setLang('fr');
+
+  const prog = document.getElementById('progress');
+  addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const max = h.scrollHeight - innerHeight;
+    if (prog && max > 0) prog.style.width = (h.scrollTop / max * 100) + '%';
+  }, { passive: true });
+</script>
+<script src="siteui.js?v=4"></script>
+<script src="phase3/archive-data.js?v=1"></script>
+<script src="phase3/search.js?v=2"></script>
+<script src="hud.js?v=3"></script>
+</body>
+</html>

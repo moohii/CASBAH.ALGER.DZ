@@ -1,0 +1,361 @@
+/* =====================================================================
+   CASBAH ALGER · PHASE 2 HOMEPAGE
+   "Contemporary Digital Heritage" — loaded only by index.html,
+   on top of style.css. Tokens & rules documented in DESIGN_SYSTEM.md
+   ===================================================================== */
+
+/* ---------- 1. Palette : warm archival charcoal, ivory, copper ---------- */
+body.home2{
+  --bg:#0D0C0A;
+  --bg2:#141210;
+  --panel:#171410;
+  --fg:#F2ECE1;
+  --muted:#A59B8A;
+  --line:rgba(242,236,225,.14);
+  --line-strong:rgba(242,236,225,.55);
+  --accent:#B4794E;
+  --copper:#B4794E;
+  --sand:#CDBA9B;
+  --ivory:#F2ECE1;
+  --serif:Georgia,'Times New Roman',serif;
+  background:
+    radial-gradient(900px 620px at 85% -10%, rgba(180,121,78,.08), transparent 60%),
+    radial-gradient(700px 500px at 0% 30%, rgba(205,186,155,.04), transparent 55%),
+    var(--bg);
+  color:var(--fg);
+  font-size:13.5px;
+}
+html.lightmode body.home2{
+  --bg:#EDE7DC;
+  --bg2:#E3DBCB;
+  --panel:#F3EEE4;
+  --fg:#171310;
+  --muted:#6E6455;
+  --line:rgba(23,19,16,.16);
+  --line-strong:rgba(23,19,16,.55);
+  --accent:#8A5530;
+  --copper:#8A5530;
+  --sand:#8C7A5C;
+  --ivory:#F7F2E8;
+}
+body.home2 ::selection{background:var(--copper);color:var(--bg)}
+
+/* ---------- 2. Section shell & editorial rhythm ---------- */
+body.home2 section{padding-block:clamp(64px,9vw,128px);border-bottom:1px solid var(--line)}
+body.home2 section::before{
+  content:counter(sec,decimal-leading-zero) " / 08";
+  font-size:9px;letter-spacing:.22em;color:var(--muted);
+  top:18px;inset-inline-end:20px;
+}
+@media (min-width:640px){ body.home2 section::before{inset-inline-end:32px} }
+@media (min-width:1200px){ body.home2 section::before{inset-inline-end:48px} }
+
+body.home2 .sec-head{
+  display:flex;justify-content:space-between;align-items:flex-end;
+  gap:clamp(16px,3vw,48px);flex-wrap:wrap;margin-bottom:clamp(24px,4vw,52px);
+}
+body.home2 .sec-title{font-size:clamp(30px,4.8vw,68px);margin:12px 0 0}
+html[lang="ar"] body.home2 .sec-title{font-size:clamp(30px,4.6vw,60px);line-height:1.3}
+body.home2 .sec-side{max-width:42ch;margin:0;color:var(--muted);font-size:12px;line-height:1.95}
+html[lang="ar"] body.home2 .sec-side{font-family:var(--ar);font-size:12.5px}
+
+/* editorial serif accents (French / English only) */
+body.home2 .serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+
+/* ---------- 3. Cinematic hero ---------- */
+body.home2 .hero{padding:0;border-bottom:1px solid var(--line)}
+body.home2 .hero > .wrap{
+  min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;
+  padding-top:128px;padding-bottom:0;
+}
+body.home2 .hero-kicker{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  margin-bottom:clamp(18px,3vw,40px);
+}
+body.home2 .hero-coord{font-family:var(--mono);font-size:9px;letter-spacing:.22em;color:var(--muted);direction:ltr}
+body.home2 .hero-title{font-size:clamp(42px,9vw,132px);line-height:1.02;margin:0;letter-spacing:-.03em}
+html[lang="ar"] body.home2 .hero-title{font-size:clamp(40px,8.4vw,120px);line-height:1.18;letter-spacing:0}
+body.home2 .hero h1 span{display:block}
+body.home2 .hero h1 span + span::before{content:none}
+body.home2 .hero-title .ht-alt{
+  display:block;font-family:var(--serif);font-style:italic;font-weight:400;
+  font-size:clamp(15px,2vw,24px);letter-spacing:.01em;color:var(--muted);margin-top:14px;
+}
+html[lang="fr"] body.home2 .hero-title{font-family:var(--disp)}
+body.home2 .hero-grid{
+  display:flex;justify-content:space-between;align-items:flex-end;gap:22px;
+  flex-wrap:wrap;margin-top:clamp(18px,3vw,32px);
+}
+body.home2 .hero-sub{
+  max-width:54ch;margin:0;color:var(--muted);text-transform:none;letter-spacing:.01em;
+  font-family:var(--mono);font-size:11px;line-height:2;
+}
+html[lang="ar"] body.home2 .hero-sub{font-family:var(--ar);font-size:13px;line-height:1.95}
+body.home2 .hero-actions{display:flex;gap:8px;flex-wrap:wrap}
+body.home2 .hero-figure{margin:clamp(20px,3vw,38px) 0 0;display:grid;gap:0}
+body.home2 .hero-img{height:clamp(220px,38vh,420px);margin-top:0;overflow:hidden;position:relative}
+body.home2 .hero-img img{filter:sepia(.12) contrast(1.02) saturate(.9);transition:filter .8s ease,transform .1s linear}
+body.home2 .hero-img:hover img{filter:none}
+body.home2 .hero-figure figcaption{
+  display:flex;justify-content:space-between;gap:12px;padding:10px 0 20px;
+  border-bottom:1px solid var(--line);
+  font-family:var(--mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+}
+html[lang="ar"] body.home2 .hero-figure figcaption{font-family:var(--ar);letter-spacing:0;font-size:10.5px}
+
+/* ticker band (reuses .strip from style.css) */
+body.home2 .strip{margin-top:0;border-block:1px solid var(--line)}
+body.home2 .strip-in{font-size:clamp(26px,4.6vw,52px)}
+@media (max-width:639px){
+  /* keep the hero kicker clear of the fixed HUD on phones */
+  body.home2 .hero > .wrap{padding-top:196px}
+}
+
+/* ---------- 4. Archive overview ---------- */
+body.home2 .ov-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1px;
+  background:var(--line);border:1px solid var(--line);margin-top:clamp(18px,3vw,34px);
+}
+body.home2 .ov-cell{background:var(--bg);padding:clamp(13px,2vw,24px);position:relative}
+body.home2 .ov-cell .n{
+  font-family:var(--head);font-weight:500;font-size:clamp(26px,3.6vw,50px);
+  line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums;
+  direction:ltr;unicode-bidi:isolate;display:inline-block;
+}
+html[lang="ar"] body.home2 .ov-cell .n{font-family:var(--ar);font-weight:600;letter-spacing:0}
+body.home2 .ov-cell .t{
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--muted);margin-top:8px;
+}
+html[lang="ar"] body.home2 .ov-cell .t{font-family:var(--ar);letter-spacing:0;font-size:11px}
+body.home2 .ov-note{
+  margin-top:16px;font-family:var(--mono);font-size:9px;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted);
+}
+html[lang="ar"] body.home2 .ov-note{font-family:var(--ar);letter-spacing:0;font-size:10.5px;text-transform:none}
+@media (max-width:899px){ body.home2 .ov-grid{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:479px){ body.home2 .ov-grid{grid-template-columns:1fr} }
+
+/* ---------- 5. Interactive 3D archive (cylinder) ---------- */
+body.home2 .cylwrap{padding-block:clamp(56px,8vw,110px);overflow:hidden}
+body.home2 .cyl-stage{height:clamp(360px,58vh,600px);touch-action:pan-y}
+body.home2 .cyl-stage:focus-visible{outline:1px solid var(--copper);outline-offset:-4px}
+body.home2 .cyl-slide{border-color:var(--line);background:var(--panel)}
+body.home2 .cyl-slide:hover{border-color:var(--line-strong)}
+body.home2 .cyl-slide img{filter:sepia(.12) saturate(.92)}
+body.home2 .cyl-slide:hover img{filter:none}
+body.home2 .cyl-slide .ccap{display:flex;align-items:baseline;gap:8px}
+body.home2 .cyl-slide .ccap b{
+  font-family:var(--mono);font-weight:400;font-size:8.5px;letter-spacing:.1em;color:var(--copper);flex:none;
+}
+body.home2 .cyl-slide .ccap .ctxt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.home2 .cyl-slide.front{border-color:var(--line-strong)}
+body.home2 .cyl-hint{margin-top:14px}
+
+/* ---------- 6. Historical timeline ---------- */
+body.home2 .tl{list-style:none;margin:10px 0 0;border-top:1px solid var(--line)}
+body.home2 .tl-row{border-bottom:1px solid var(--line)}
+body.home2 .tl-link{
+  display:grid;grid-template-columns:minmax(74px,104px) 1fr auto 26px;
+  align-items:center;gap:clamp(12px,2.5vw,30px);
+  padding:clamp(12px,1.9vw,22px) 6px;
+  transition:background .3s ease,color .3s ease;
+}
+body.home2 .tl-link:hover{background:var(--fg);color:var(--bg)}
+body.home2 .tl-year{font-family:var(--disp);font-size:clamp(22px,3.2vw,40px);line-height:1;letter-spacing:.01em}
+body.home2 .tl-bar{height:1px;background:var(--line-strong);position:relative;overflow:hidden;opacity:.6}
+body.home2 .tl-bar i{
+  position:absolute;inset-block:0;inset-inline-start:0;width:0;background:var(--copper);
+  transition:width 1.1s cubic-bezier(.2,.6,.2,1) .15s;
+}
+body.home2 .tl-row.in .tl-bar i{width:var(--w,0%)}
+body.home2 .tl-link:hover .tl-bar{background:var(--bg);opacity:.4}
+body.home2 .tl-count{
+  font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--muted);white-space:nowrap;
+}
+html[lang="ar"] body.home2 .tl-count{font-family:var(--ar);letter-spacing:0;font-size:11px}
+body.home2 .tl-link:hover .tl-count{color:inherit;opacity:.75}
+body.home2 .tl-arrow{font-size:14px;text-align:center;transition:transform .3s ease}
+body.home2 .tl-link:hover .tl-arrow{transform:translate(4px,-4px)}
+html[dir="rtl"] body.home2 .tl-link:hover .tl-arrow{transform:translate(-4px,-4px)}
+@media (max-width:639px){
+  body.home2 .tl-link{grid-template-columns:56px 1fr auto;gap:10px}
+  body.home2 .tl-arrow{display:none}
+  body.home2 .tl-bar{display:none}
+}
+
+/* ---------- 7. Featured memories ---------- */
+body.home2 .feat-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,22px);
+  margin-top:clamp(8px,1.5vw,16px);
+}
+@media (max-width:1099px){ body.home2 .feat-grid{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:419px){ body.home2 .feat-grid{grid-template-columns:1fr} }
+body.home2 .feat-card{
+  display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);
+  overflow:hidden;position:relative;
+  transition:border-color .35s ease,transform .5s cubic-bezier(.2,.6,.2,1);
+}
+body.home2 .feat-card:hover{border-color:var(--line-strong);transform:translateY(-4px)}
+body.home2 .feat-card figure{margin:0;aspect-ratio:4/3;overflow:hidden;background:var(--bg2)}
+body.home2 .feat-card img{
+  filter:sepia(.15) saturate(.85);
+  transition:transform .9s cubic-bezier(.2,.6,.2,1),filter .6s ease;
+}
+body.home2 .feat-card:hover img{transform:scale(1.06);filter:none}
+body.home2 .feat-body{display:flex;flex-direction:column;gap:8px;flex:1;padding:14px 16px 16px}
+body.home2 .feat-meta{
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);
+}
+body.home2 .feat-body h3{
+  font-family:var(--ar);font-weight:500;font-size:13px;line-height:1.7;margin:0;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+html[lang="fr"] body.home2 .feat-body h3{font-family:var(--body)}
+body.home2 .feat-more{
+  margin-top:auto;padding-top:10px;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:10px;
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+}
+html[lang="ar"] body.home2 .feat-more{font-family:var(--ar);letter-spacing:0;font-size:10px}
+
+/* ---------- 8. Visual gallery + lightbox ---------- */
+body.home2 .gal-grid{
+  display:grid;grid-template-columns:repeat(12,1fr);
+  grid-auto-rows:clamp(78px,8.4vw,128px);gap:clamp(6px,1vw,12px);
+  margin-top:clamp(22px,4vw,44px);
+}
+body.home2 .gal-item{
+  position:relative;display:block;overflow:hidden;padding:0;border:1px solid var(--line);
+  background:var(--bg2);grid-column:span 4;grid-row:span 2;cursor:zoom-in;min-width:0;
+}
+body.home2 .gal-item.wide{grid-column:span 8}
+body.home2 .gal-item.sq{grid-column:span 6}
+body.home2 .gal-item.tall{grid-row:span 3}
+body.home2 .gal-item img{
+  filter:sepia(.1) saturate(.9);
+  transition:transform .9s cubic-bezier(.2,.6,.2,1),filter .6s ease;
+}
+body.home2 .gal-item:hover img{transform:scale(1.05);filter:none}
+body.home2 .gal-item::after{
+  content:"⤢";position:absolute;inset-block-end:8px;inset-inline-end:10px;
+  color:#fff;font-size:13px;opacity:0;transition:opacity .3s ease;
+  text-shadow:0 1px 3px rgba(0,0,0,.55);
+}
+body.home2 .gal-item:hover::after{opacity:1}
+@media (max-width:699px){
+  body.home2 .gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(120px,36vw,180px)}
+  body.home2 .gal-item,body.home2 .gal-item.wide,body.home2 .gal-item.sq{grid-column:span 1;grid-row:span 1}
+  body.home2 .gal-item.tall{grid-row:span 2}
+}
+
+body.home2 .lightbox{
+  position:fixed;inset:0;z-index:130;display:flex;align-items:center;justify-content:center;
+  padding:clamp(12px,4vw,48px);
+  background:color-mix(in srgb, var(--bg) 96%, transparent);
+  opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s ease;
+}
+body.home2 .lightbox.open{opacity:1;visibility:visible}
+body.home2 .lb-figure{margin:0;display:flex;flex-direction:column;gap:14px;max-width:min(1120px,100%)}
+body.home2 .lb-figure img{
+  width:auto;height:auto;max-width:100%;max-height:78vh;object-fit:contain;margin-inline:auto;
+  box-shadow:0 30px 90px rgba(0,0,0,.5);transform:scale(.98);transition:transform .35s ease;
+}
+body.home2 .lightbox.open .lb-figure img{transform:scale(1)}
+body.home2 .lb-caption{
+  display:flex;justify-content:space-between;gap:16px;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);
+}
+html[lang="ar"] body.home2 .lb-caption{font-family:var(--ar);letter-spacing:0;font-size:11px}
+body.home2 .lb-count{direction:ltr;unicode-bidi:isolate}
+body.home2 .lb-btn{
+  position:absolute;z-index:2;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--line-strong);background:color-mix(in srgb,var(--bg) 60%,transparent);
+  color:var(--fg);font-size:16px;cursor:pointer;transition:background .2s ease,color .2s ease;
+}
+body.home2 .lb-btn:hover{background:var(--fg);color:var(--bg)}
+body.home2 .lb-close{top:16px;inset-inline-end:16px}
+body.home2 .lb-prev{top:50%;inset-inline-start:12px;transform:translateY(-50%)}
+body.home2 .lb-next{top:50%;inset-inline-end:12px;transform:translateY(-50%)}
+@media (max-width:639px){
+  body.home2 .lb-prev{top:auto;bottom:14px;inset-inline-start:14px;transform:none}
+  body.home2 .lb-next{top:auto;bottom:14px;inset-inline-end:14px;transform:none}
+  body.home2 .lb-close{top:14px;inset-inline-end:14px}
+  body.home2 .lb-figure img{max-height:70vh}
+}
+body.lb-open{overflow:hidden}
+
+/* ---------- 9. Archive discovery (search) ---------- */
+body.home2 .disc-box{border:1px solid var(--line);background:var(--panel);padding:clamp(16px,3vw,36px)}
+body.home2 .disc-search{
+  display:flex;align-items:center;gap:12px;
+  border-bottom:1px solid var(--line-strong);padding-bottom:12px;
+}
+body.home2 .disc-search .sicon{font-size:18px;line-height:1;color:var(--copper)}
+body.home2 #archSearch{
+  flex:1;min-width:0;background:none;border:0;outline:0;color:var(--fg);
+  font-family:var(--ar);font-size:clamp(15px,2vw,21px);
+}
+html[lang="fr"] body.home2 #archSearch{font-family:var(--mono)}
+body.home2 #archSearch::placeholder{color:var(--muted);opacity:.7}
+body.home2 .disc-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+body.home2 .disc-chip{
+  border:1px solid var(--line);background:none;color:var(--muted);cursor:pointer;
+  font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;padding:5px 12px;transition:.2s ease;
+}
+body.home2 .disc-chip:hover{border-color:var(--line-strong);color:var(--fg)}
+body.home2 .disc-chip.active{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+body.home2 .disc-count{
+  margin:18px 0 2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);
+}
+body.home2 .disc-count b{color:var(--copper);font-weight:500}
+body.home2 .disc-results{margin-top:6px}
+body.home2 .dres{
+  display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:baseline;
+  padding:12px 4px;border-bottom:1px solid var(--line);color:inherit;transition:background .2s ease;
+}
+body.home2 .dres:hover{background:color-mix(in srgb,var(--fg) 6%,transparent)}
+body.home2 .dres .dy{font-family:var(--mono);font-size:10px;color:var(--copper)}
+body.home2 .dres .dt{
+  font-size:12px;line-height:1.7;min-width:0;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+}
+html[lang="ar"] body.home2 .dres .dt{font-family:var(--ar);font-size:12.5px}
+body.home2 .dres .dd{font-family:var(--mono);font-size:9px;color:var(--muted);white-space:nowrap}
+@media (max-width:479px){ body.home2 .dres .dd{display:none} body.home2 .dres{grid-template-columns:44px 1fr} }
+body.home2 .disc-more{margin-top:20px}
+body.home2 .disc-empty{padding:26px 4px;color:var(--muted);font-size:12px}
+html[lang="ar"] body.home2 .disc-empty{font-family:var(--ar)}
+body.home2 .disc-cta{margin-top:14px}
+
+/* ---------- 10. About the archive ---------- */
+body.home2 .about2{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,72px);align-items:center;
+}
+@media (max-width:819px){ body.home2 .about2{grid-template-columns:1fr} }
+body.home2 .about-copy p{color:var(--muted);line-height:2;margin-bottom:12px;max-width:56ch;font-size:12px}
+html[lang="ar"] body.home2 .about-copy p{font-family:var(--ar);font-size:13px}
+body.home2 .about-copy p b{color:var(--fg);font-weight:500}
+body.home2 .about-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+body.home2 .about-figure{
+  margin:0;border:1px solid var(--line);background:var(--panel);padding:12px;
+}
+body.home2 .about-figure img{aspect-ratio:1/1.12;object-fit:cover;filter:sepia(.15)}
+body.home2 .about-figure figcaption{
+  margin-top:10px;font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:10px;
+}
+html[lang="ar"] body.home2 .about-figure figcaption{font-family:var(--ar);letter-spacing:0;font-size:10px}
+
+/* ---------- 11. Header / footer polish on the homepage ---------- */
+body.home2 .header-in{min-height:60px}
+body.home2 footer{margin-top:0}
+body.home2 .footer-logo{font-size:14px;letter-spacing:.14em}
+
+/* ---------- 12. Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce){
+  body.home2 .tl-bar i{transition:none}
+  body.home2 .feat-card,body.home2 .gal-item img,body.home2 .feat-card img{transition:none}
+  body.home2 .feat-card:hover{transform:none}
+}

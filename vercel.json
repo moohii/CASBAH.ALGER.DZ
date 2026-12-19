@@ -1,0 +1,89 @@
+{
+  "redirects": [
+    {
+      "source": "/citadelle/citadelle-d-alger.html",
+      "destination": "/citadelle-casbah-alger.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2019.html",
+      "destination": "/casbah-alger-2019.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2019",
+      "destination": "/casbah-alger-2019.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2020.html",
+      "destination": "/casbah-alger-2020.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2020",
+      "destination": "/casbah-alger-2020.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2021.html",
+      "destination": "/casbah-alger-2021.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2021",
+      "destination": "/casbah-alger-2021.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2022.html",
+      "destination": "/casbah-alger-2022.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2022",
+      "destination": "/casbah-alger-2022.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2023.html",
+      "destination": "/casbah-alger-2023.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2023",
+      "destination": "/casbah-alger-2023.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2024.html",
+      "destination": "/casbah-alger-2024.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2024",
+      "destination": "/casbah-alger-2024.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2025.html",
+      "destination": "/casbah-alger-2025.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2025",
+      "destination": "/casbah-alger-2025.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026.html",
+      "destination": "/casbah-alger-2026.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/2026",
+      "destination": "/casbah-alger-2026.html",
+      "statusCode": 301
+    }
+  ]
+}
