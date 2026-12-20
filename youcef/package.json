@@ -1,0 +1,30 @@
+{
+  "name": "youcef-professional-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A premium, privacy-first professional portfolio for an Algerian professional based in Ireland, with a multilingual public site, a private dashboard and PDF CV generation.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node scripts/build-static.js",
+    "assets": "python scripts/make-assets.py",
+    "admin:create": "node scripts/create-admin.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "portfolio",
+    "professional",
+    "ireland",
+    "multilingual",
+    "privacy-first"
+  ],
+  "author": "Youcef",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "pdfkit": "^0.17.2"
+  }
+}

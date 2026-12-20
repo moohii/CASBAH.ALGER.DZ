@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "shared": {
+    "name": "Youcef Rai",
+    "email": "youcefchiva@outlook.fr",
+    "linkedin": "",
+    "photo": "/assets/portrait_cropped.jpg",
+    "location": "Dublin, Ireland",
+    "privacyEmail": "youcefchiva@outlook.fr"
+  },
+  "locales": {
+    "en": {
+      "meta": {
+        "title": "Youcef Rai — Security & Operations Professional | Dublin",
+        "description": "Portfolio of Youcef Rai, a security and operations professional based in Dublin, Ireland, with experience in corporate security, hospitality and facilities support."
+      },
+      "hero": {
+        "eyebrow": "Security professional · Based in Dublin, Ireland",
+        "headline": "Security, service and",
+        "accent": "reliability.",
+        "intro": "I am Youcef Rai, an Algerian professional based in Dublin with over two years of experience in security operations, alongside hospitality and facilities work. I am motivated, calm under pressure and committed to contributing to Irish workplaces and communities.",
+        "availability": "Open to security, operations and facilities opportunities in Ireland",
+        "primaryCta": "Explore my profile",
+        "secondaryCta": "Download CV"
+      },
+      "about": {
+        "lead": "A professional journey built on responsibility, vigilance and genuine care for people and places.",
+        "paragraphs": [
+          "I am an Algerian professional who has built a career in Ireland across security, hospitality and facilities support. My experience ranges from static and corporate security officer roles to hotel portering, cleaning and scaffolding work. Each role taught me something about discipline, service and working as part of a team.",
+          "I hold a QQI Level 4 in Security Guarding, a valid PSA licence, Safe Pass and Manual Handling training, First Aid/CPR/AED certification, Fire Safety certifications and Food Safety & HACCP Awareness. In 2024 I completed a QQI Level 5 in Healthcare Assistant at Liberties College, Dublin, and I also hold a Master’s degree in Data Management and Archives from the University of Algiers 2.",
+          "I speak Arabic and French natively and work in English at an advanced level (C1). I am ambitious and responsible, and I want to keep developing professionally while making a positive contribution to the society I live in."
+        ],
+        "quote": "Safety is not only a job. It is a way of paying attention to people.",
+        "values": [
+          { "title": "Reliability", "description": "Dependable on every shift, with a strong sense of responsibility." },
+          { "title": "Vigilance", "description": "Attentive to detail and calm when a situation needs a clear response." },
+          { "title": "Respect", "description": "Treats every guest, visitor and colleague with courtesy and dignity." },
+          { "title": "Teamwork", "description": "Works closely with front desk, housekeeping, security and site teams." },
+          { "title": "Adaptability", "description": "Comfortable moving between security, hospitality, cleaning and construction." },
+          { "title": "Continuous learning", "description": "Keeps adding qualifications and skills, in Ireland and beyond." }
+        ]
+      },
+      "experience": {
+        "intro": "Roles in security, hospitality and site support across Dublin, with two years of security experience. Earlier roles include cleaner operative (1.5 years), night porter (1.5 years) and scaffolder’s operative.",
+        "emptyTitle": "Professional experience",
+        "emptyText": "Verified roles will be published here."
+      },
+      "education": {
+        "intro": "Qualifications, training and certifications that reflect a commitment to continuous development.",
+        "emptyTitle": "Verified qualifications only",
+        "emptyText": "Education, training and certifications will be added here after verification.",
+        "items": [
+          { "qualification": "QQI Level 5 in Healthcare Assistant", "institution": "Liberties College", "location": "Dublin 8, Ireland", "period": "September 2024", "description": "Completed a QQI Level 5 programme in healthcare support." },
+          { "qualification": "Master’s Degree in Data Management and Archives", "institution": "University of Algiers 2", "location": "Algiers, Algeria", "period": "", "description": "Postgraduate study in data, records and archive management." },
+          { "qualification": "QQI Level 4 in Security Guarding", "institution": "", "location": "", "period": "", "description": "Professional security qualification." },
+          { "qualification": "PSA Licence (Private Security Authority)", "institution": "", "location": "Ireland", "period": "", "description": "Valid licence to work in private security in Ireland." },
+          { "qualification": "Safe Pass & Manual Handling", "institution": "", "location": "", "period": "", "description": "Construction safety and manual handling training." },
+          { "qualification": "First Aid / CPR / AED", "institution": "", "location": "", "period": "", "description": "Emergency first response certification." },
+          { "qualification": "Fire Safety Certification", "institution": "", "location": "", "period": "", "description": "Fire safety training and awareness." },
+          { "qualification": "Food Safety & HACCP Awareness (Level 1 & 2)", "institution": "", "location": "", "period": "", "description": "Food hygiene and HACCP awareness." }
+        ]
+      },
+      "skills": {
+        "intro": "A blend of security discipline, interpersonal strength and a genuine willingness to keep learning.",
+        "core": [
+          { "name": "Security operations", "note": "Access control, CCTV monitoring, patrolling, incident response and written reports." },
+          { "name": "Reliability", "note": "Dependable under pressure, with a strong sense of responsibility." },
+          { "name": "Teamwork", "note": "Coordinates well with housekeeping, front desk and security teams." },
+          { "name": "Problem solving", "note": "Assesses situations calmly and chooses practical responses." },
+          { "name": "Attention to detail", "note": "Careful with safety checks, reports and daily routines." },
+          { "name": "Adaptability", "note": "Experienced across security, hospitality, cleaning and construction." }
+        ],
+        "technical": [
+          { "name": "Access control systems", "level": "" },
+          { "name": "CCTV monitoring", "level": "" },
+          { "name": "Incident reporting", "level": "" },
+          { "name": "Fire safety checks", "level": "" },
+          { "name": "First Aid / CPR / AED", "level": "" },
+          { "name": "Safe Pass", "level": "" },
+          { "name": "Manual handling", "level": "" },
+          { "name": "Microsoft Office", "level": "" },
+          { "name": "Customer service", "level": "" }
+        ],
+        "technicalEmpty": "Technical skills will be listed after verification."
+      },
+      "languages": {
+        "intro": "Three languages, three ways of understanding people and the world of work.",
+        "items": [
+          { "name": "Arabic", "level": "Native", "note": "Native language" },
+          { "name": "French", "level": "Native", "note": "Native language" },
+          { "name": "English", "level": "Advanced (C1)", "note": "Working language in Ireland" }
+        ]
+      },
+      "projects": {
+        "intro": "A considered selection of work, projects and professional achievements. Only approved examples are shared.",
+        "emptyTitle": "Selected work, shared with care",
+        "emptyText": "Project case studies and professional samples will be published here once they are reviewed and approved. Qualifications and certifications are listed in the education section."
+      },
+      "community": {
+        "statement": "I believe a career should create value beyond the workplace. I am committed to contributing positively to Irish society through respect, participation and everyday responsibility.",
+        "intro": "Genuine community involvement and volunteering, documented as it happens.",
+        "emptyTitle": "Contribution begins with intention",
+        "emptyText": "Community activities and volunteering will be added here when they can be shared accurately and with the relevant organisations’ consent."
+      },
+      "objectives": {
+        "intro": "The next chapter is about building a career that is meaningful, stable and useful to others.",
+        "items": [
+          { "title": "Grow in security and operations", "description": "Build on two years of security experience and take on more responsibility within Irish organisations." },
+          { "title": "Keep learning", "description": "Continue professional training in safety, security, healthcare and digital skills." },
+          { "title": "Contribute to Irish society", "description": "Be a reliable colleague and an active, respectful member of the community I live in." },
+          { "title": "Build a long-term future in Ireland", "description": "Establish a stable career that combines security, service and continuous development." }
+        ]
+      },
+      "cv": {
+        "note": "A concise, professionally formatted CV containing the information approved for publication. Further details can be discussed directly."
+      },
+      "contact": {
+        "intro": "If you would like to discuss an opportunity, ask a question or simply connect, I would be glad to hear from you."
+      }
+    },
+    "fr": {
+      "meta": {
+        "title": "Youcef Rai — Professionnel de la sécurité et des opérations | Dublin",
+        "description": "Portfolio de Youcef Rai, professionnel de la sécurité et des opérations établi à Dublin, en Irlande, avec une expérience en sécurité d’entreprise, hôtellerie et services aux bâtiments."
+      },
+      "hero": {
+        "eyebrow": "Professionnel de la sécurité · Établi à Dublin, Irlande",
+        "headline": "Sécurité, service et",
+        "accent": "fiabilité.",
+        "intro": "Je suis Youcef Rai, un professionnel algérien établi à Dublin avec plus de deux ans d’expérience dans la sécurité, ainsi qu’une expérience dans l’hôtellerie et les services aux bâtiments. Je suis motivé, calme sous pression et déterminé à contribuer aux entreprises et aux communautés irlandaises.",
+        "availability": "Ouvert aux opportunités en sécurité, opérations et services aux bâtiments en Irlande",
+        "primaryCta": "Découvrir mon profil",
+        "secondaryCta": "Télécharger le CV"
+      },
+      "about": {
+        "lead": "Un parcours professionnel fondé sur la responsabilité, la vigilance et le souci sincère des personnes et des lieux.",
+        "paragraphs": [
+          "Je suis un professionnel algérien qui a construit sa carrière en Irlande dans la sécurité, l’hôtellerie et les services aux bâtiments. Mon expérience va des postes d’agent de sécurité statique et d’entreprise au portage hôtelier, au nettoyage et à l’échafaudage. Chaque poste m’a appris la discipline, le service et le travail en équipe.",
+          "Je détiens un QQI Level 4 en sécurité (Security Guarding), une licence PSA valide, les formations Safe Pass et Manual Handling, une certification de premiers secours/CPR/AED, des certificats en sécurité incendie et en hygiène alimentaire (HACCP). En 2024, j’ai obtenu un QQI Level 5 en aide-soignant (Healthcare Assistant) au Liberties College de Dublin, et je suis également titulaire d’un master en gestion de données et archives de l’Université d’Alger 2.",
+          "Je parle arabe et français couramment et je travaille en anglais à un niveau avancé (C1). Je suis ambitieux et responsable, et je souhaite continuer à me développer professionnellement tout en apportant une contribution positive à la société dans laquelle je vis."
+        ],
+        "quote": "La sécurité n’est pas seulement un métier. C’est une manière de faire attention aux gens.",
+        "values": [
+          { "title": "Fiabilité", "description": "Fiable à chaque service, avec un fort sens des responsabilités." },
+          { "title": "Vigilance", "description": "Attentif aux détails et calme lorsqu’une situation demande une réponse claire." },
+          { "title": "Respect", "description": "Traite chaque client, visiteur et collègue avec courtoisie et dignité." },
+          { "title": "Travail d’équipe", "description": "Collabore étroitement avec la réception, l’entretien, la sécurité et les équipes de site." },
+          { "title": "Adaptabilité", "description": "À l’aise entre sécurité, hôtellerie, nettoyage et construction." },
+          { "title": "Apprentissage continu", "description": "Continue d’acquérir des qualifications et des compétences, en Irlande et ailleurs." }
+        ]
+      },
+      "experience": {
+        "intro": "Des postes en sécurité, hôtellerie et support de site à Dublin, avec deux ans d’expérience en sécurité. Des expériences antérieures incluent agent d’entretien (1,5 an), veilleur de nuit (1,5 an) et ouvrier échafaudeur.",
+        "emptyTitle": "Expérience professionnelle",
+        "emptyText": "Les postes vérifiés seront publiés ici."
+      },
+      "education": {
+        "intro": "Des diplômes, formations et certifications qui témoignent d’un engagement envers le développement continu.",
+        "emptyTitle": "Uniquement des qualifications vérifiées",
+        "emptyText": "Les formations, diplômes et certifications seront ajoutés ici après vérification.",
+        "items": [
+          { "qualification": "QQI Level 5 en aide-soignant (Healthcare Assistant)", "institution": "Liberties College", "location": "Dublin 8, Irlande", "period": "Septembre 2024", "description": "Programme QQI Level 5 en accompagnement et soins de santé." },
+          { "qualification": "Master en gestion de données et archives", "institution": "Université d’Alger 2", "location": "Alger, Algérie", "period": "", "description": "Études supérieures en gestion des données, des documents et des archives." },
+          { "qualification": "QQI Level 4 en sécurité (Security Guarding)", "institution": "", "location": "", "period": "", "description": "Qualification professionnelle de sécurité." },
+          { "qualification": "Licence PSA (Private Security Authority)", "institution": "", "location": "Irlande", "period": "", "description": "Licence valide pour exercer dans la sécurité privée en Irlande." },
+          { "qualification": "Safe Pass & manutention manuelle", "institution": "", "location": "", "period": "", "description": "Formation en sécurité sur les chantiers et manutention manuelle." },
+          { "qualification": "Premiers secours / CPR / AED", "institution": "", "location": "", "period": "", "description": "Certification d’intervention d’urgence." },
+          { "qualification": "Certification en sécurité incendie", "institution": "", "location": "", "period": "", "description": "Formation et sensibilisation à la sécurité incendie." },
+          { "qualification": "Hygiène alimentaire et HACCP (niveaux 1 et 2)", "institution": "", "location": "", "period": "", "description": "Sensibilisation à l’hygiène alimentaire et au HACCP." }
+        ]
+      },
+      "skills": {
+        "intro": "Un équilibre entre rigueur de la sécurité, qualités relationnelles et volonté sincère de continuer à apprendre.",
+        "core": [
+          { "name": "Sécurité opérationnelle", "note": "Contrôle d’accès, vidéosurveillance, rondes, gestion des incidents et rapports écrits." },
+          { "name": "Fiabilité", "note": "Fiable sous pression, avec un fort sens des responsabilités." },
+          { "name": "Travail d’équipe", "note": "Bonne coordination avec l’entretien, la réception et les équipes de sécurité." },
+          { "name": "Résolution de problèmes", "note": "Évalue les situations avec calme et choisit des réponses pragmatiques." },
+          { "name": "Souci du détail", "note": "Minutieux dans les contrôles de sécurité, les rapports et les routines quotidiennes." },
+          { "name": "Adaptabilité", "note": "Expérimenté en sécurité, hôtellerie, nettoyage et construction." }
+        ],
+        "technical": [
+          { "name": "Systèmes de contrôle d’accès", "level": "" },
+          { "name": "Vidéosurveillance", "level": "" },
+          { "name": "Rapports d’incident", "level": "" },
+          { "name": "Contrôles sécurité incendie", "level": "" },
+          { "name": "Premiers secours / CPR / AED", "level": "" },
+          { "name": "Safe Pass", "level": "" },
+          { "name": "Manutention manuelle", "level": "" },
+          { "name": "Microsoft Office", "level": "" },
+          { "name": "Service client", "level": "" }
+        ],
+        "technicalEmpty": "Les compétences techniques seront ajoutées après vérification."
+      },
+      "languages": {
+        "intro": "Trois langues, trois façons de comprendre les personnes et le monde du travail.",
+        "items": [
+          { "name": "Arabe", "level": "Langue maternelle", "note": "Langue maternelle" },
+          { "name": "Français", "level": "Langue maternelle", "note": "Langue maternelle" },
+          { "name": "Anglais", "level": "Avancé (C1)", "note": "Langue de travail en Irlande" }
+        ]
+      },
+      "projects": {
+        "intro": "Une sélection réfléchie de travaux, de projets et de réalisations professionnelles. Seuls les exemples approuvés sont partagés.",
+        "emptyTitle": "Des travaux partagés avec soin",
+        "emptyText": "Les études de cas et exemples professionnels seront publiés ici après examen et approbation. Les diplômes et certifications figurent dans la section formation."
+      },
+      "community": {
+        "statement": "Je crois qu’une carrière doit créer de la valeur au-delà du lieu de travail. Je m’engage à contribuer positivement à la société irlandaise par le respect, la participation et la responsabilité au quotidien.",
+        "intro": "Un engagement communautaire authentique, documenté au fur et à mesure.",
+        "emptyTitle": "La contribution commence par l’intention",
+        "emptyText": "Les activités communautaires et le bénévolat seront ajoutés ici lorsqu’ils pourront être partagés avec précision et avec l’accord des organisations concernées."
+      },
+      "objectives": {
+        "intro": "La prochaine étape consiste à construire une carrière utile, stable et porteuse de sens.",
+        "items": [
+          { "title": "Évoluer dans la sécurité et les opérations", "description": "M’appuyer sur deux ans d’expérience en sécurité et assumer davantage de responsabilités au sein d’organisations irlandaises." },
+          { "title": "Continuer à apprendre", "description": "Poursuivre des formations professionnelles en sécurité, premiers secours, santé et compétences numériques." },
+          { "title": "Contribuer à la société irlandaise", "description": "Être un collègue fiable et un membre actif et respectueux de la communauté dans laquelle je vis." },
+          { "title": "Construire un avenir durable en Irlande", "description": "Établir une carrière stable qui allie sécurité, service et développement continu." }
+        ]
+      },
+      "cv": {
+        "note": "Un CV concis et soigneusement mis en page, contenant les informations approuvées pour publication. Les détails complémentaires peuvent être discutés directement."
+      },
+      "contact": {
+        "intro": "Si vous souhaitez discuter d’une opportunité, poser une question ou simplement entrer en contact, je serai heureux de vous lire."
+      }
+    },
+    "ar": {
+      "meta": {
+        "title": "يوسف راي — محترف الأمن والعمليات | دبلن",
+        "description": "الملف المهني ليوسف راي، محترف في الأمن والعمليات مقيم في دبلن، أيرلندا، بخبرة في الأمن المؤسسي والفندقة ودعم المرافق."
+      },
+      "hero": {
+        "eyebrow": "محترف أمني · مقيم في دبلن، أيرلندا",
+        "headline": "الأمن والخدمة",
+        "accent": "والموثوقية.",
+        "intro": "أنا يوسف راي، محترف جزائري مقيم في دبلن، أمتلك أكثر من سنتين من الخبرة في مجال الأمن، إضافة إلى خبرة في الفندقة ودعم المرافق. أنا متحمس وهادئ تحت الضغط وملتزم بالمساهمة في بيئات العمل والمجتمعات الأيرلندية.",
+        "availability": "منفتح على فرص في الأمن والعمليات ودعم المرافق في أيرلندا",
+        "primaryCta": "اكتشف ملفي",
+        "secondaryCta": "تحميل السيرة الذاتية"
+      },
+      "about": {
+        "lead": "مسار مهني يقوم على المسؤولية واليقظة والاهتمام الصادق بالناس والأماكن.",
+        "paragraphs": [
+          "أنا محترف جزائري بنيت مسيرتي في أيرلندا في مجالات الأمن والفندقة ودعم المرافق. تمتد خبرتي من وظائف ضابط أمن ثابت ومؤسسي إلى خدمة النزلاء في الفندق والتنظيف وأعمال السقالات. علّمني كل دور الانضباط والخدمة والعمل ضمن فريق.",
+          "أحمل شهادة QQI المستوى 4 في الحراسة الأمنية، ورخصة PSA سارية، وتدريبات Safe Pass والمناولة اليدوية، وشهادة الإسعافات الأولية والإنعاش القلبي الرئوي وجهاز إزالة الرجفان، وشهادات السلامة من الحرائق، والتوعية بسلامة الغذاء HACCP. في عام 2024 أكملت QQI المستوى 5 كمساعد رعاية صحية في كلية Liberties في دبلن، وأحمل أيضًا درجة الماجستير في إدارة البيانات والأرشيف من جامعة الجزائر 2.",
+          "أتحدث العربية والفرنسية كلغة أم، وأعمل بالإنجليزية على مستوى متقدم (C1). أنا طموح ومسؤول، وأرغب في مواصلة التطور المهني مع تقديم مساهمة إيجابية للمجتمع الذي أعيش فيه."
+        ],
+        "quote": "الأمن ليس مجرد وظيفة، بل طريقة للاهتمام بالناس.",
+        "values": [
+          { "title": "الموثوقية", "description": "يُعتمد عليه في كل وردية، مع حس قوي بالمسؤولية." },
+          { "title": "اليقظة", "description": "منتبه للتفاصيل وهادئ عندما يتطلب الموقف استجابة واضحة." },
+          { "title": "الاحترام", "description": "يتعامل مع كل ضيف وزائر وزمل بعطف واحترام الكريم." },
+          { "title": "العمل الجماعي", "description": "يتعاون عن كثب مع الاستقبال والتدبير المنزلي والأمن وفرق الموقع." },
+          { "title": "القدرة على التكيّف", "description": "مرتاح في التنقل بين الأمن والفندقة والتنظيف والبناء." },
+          { "title": "التعلّم المستمر", "description": "يواصل اكتساب المؤهلات والمهارات في أيرلندا وخارجها." }
+        ]
+      },
+      "experience": {
+        "intro": "أدوار في الأمن والفندقة ودعم المواقع في دبلن، مع سنتين من الخبرة الأمنية. تشمل الأدوار السابقة عاملاً في التنظيف (1.5 سنة) وموظف خدمة نزلاء ليلي (1.5 سنة) وعاملاً في السقالات.",
+        "emptyTitle": "الخبرة المهنية",
+        "emptyText": "ستُنشر هنا الأدوار الموثقة."
+      },
+      "education": {
+        "intro": "مؤهلات وتدريبات وشهادات تعكس الالتزام بالتطور المستمر.",
+        "emptyTitle": "مؤهلات موثقة فقط",
+        "emptyText": "ستُضاف هنا المؤهلات والتدريبات والشهادات بعد التحقق منها.",
+        "items": [
+          { "qualification": "QQI المستوى 5 — مساعد رعاية صحية", "institution": "كلية Liberties", "location": "دبلن 8، أيرلندا", "period": "سبتمبر 2024", "description": "إتمام برنامج QQI المستوى 5 في دعم الرعاية الصحية." },
+          { "qualification": "ماجستير إدارة البيانات والأرشيف", "institution": "جامعة الجزائر 2", "location": "الجزائر العاصمة، الجزائر", "period": "", "description": "دراسات عليا في إدارة البيانات والوثائق والأرشيف." },
+          { "qualification": "QQI المستوى 4 في الحراسة الأمنية", "institution": "", "location": "", "period": "", "description": "مؤهل مهني في الحراسة الأمنية." },
+          { "qualification": "رخصة PSA (هيئة الأمن الخاص)", "institution": "", "location": "أيرلندا", "period": "", "description": "رخصة سارية للعمل في الأمن الخاص في أيرلندا." },
+          { "qualification": "Safe Pass والمناولة اليدوية", "institution": "", "location": "", "period": "", "description": "تدريب على السلامة في مواقع البناء والمناولة اليدوية." },
+          { "qualification": "الإسعافات الأولية / الإنعاش القلبي الرئوي / AED", "institution": "", "location": "", "period": "", "description": "شهادة الاستجابة للطوارئ." },
+          { "qualification": "شهادة السلامة من الحرائق", "institution": "", "location": "", "period": "", "description": "تدريب وتوعية في مجال السلامة من الحرائق." },
+          { "qualification": "سلامة الغذاء والتوعية بـ HACCP (المستوى 1 و2)", "institution": "", "location": "", "period": "", "description": "توعية في نظافة الغذاء ونظام HACCP." }
+        ]
+      },
+      "skills": {
+        "intro": "مزيج من الانضباط الأمني والقوة في التعامل مع الآخرين والرغبة الصادقة في مواصلة التعلّم.",
+        "core": [
+          { "name": "العمليات الأمنية", "note": "التحكم في الدخول، مراقبة الكاميرات، الدوريات، الاستجابة للحوادث والتقارير المكتوبة." },
+          { "name": "الموثوقية", "note": "يُعتمد عليه تحت الضغط، مع حس قوي بالمسؤولية." },
+          { "name": "العمل الجماعي", "note": "يتنسيق بشكل جيد مع فرق التدبير المنزلي والاستقبال والأمن." },
+          { "name": "حل المشكلات", "note": "يقيّم المواقف بهدوء ويختار استجابات عملية." },
+          { "name": "الانتباه للتفاصيل", "note": "دقيق في فحوصات السلامة والتقارير والروتين اليومي." },
+          { "name": "القدرة على التكيّف", "note": "خبرة في الأمن والفندقة والتنظيف والبناء." }
+        ],
+        "technical": [
+          { "name": "أنظمة التحكم في الدخول", "level": "" },
+          { "name": "مراقبة الكاميرات", "level": "" },
+          { "name": "إعداد تقارير الحوادث", "level": "" },
+          { "name": "فحوصات السلامة من الحرائق", "level": "" },
+          { "name": "الإسعافات الأولية / الإنعاش / AED", "level": "" },
+          { "name": "Safe Pass", "level": "" },
+          { "name": "المناولة اليدوية", "level": "" },
+          { "name": "Microsoft Office", "level": "" },
+          { "name": "خدمة العملاء", "level": "" }
+        ],
+        "technicalEmpty": "ستُضاف المهارات التقنية بعد التحقق منها."
+      },
+      "languages": {
+        "intro": "ثلاث لغات، وثلاث طرق لفهم الناس وعالم العمل.",
+        "items": [
+          { "name": "العربية", "level": "اللغة الأم", "note": "اللغة الأم" },
+          { "name": "الفرنسية", "level": "اللغة الأم", "note": "اللغة الأم" },
+          { "name": "الإنجليزية", "level": "متقدم (C1)", "note": "لغة العمل في أيرلندا" }
+        ]
+      },
+      "projects": {
+        "intro": "مجموعة مختارة بعناية من الأعمال والمشاريع والإنجازات المهنية. لا تُشارك إلا النماذج المعتمدة.",
+        "emptyTitle": "أعمال تُشارك بعناية",
+        "emptyText": "ستُنشر هنا دراسات الحالة والنماذج المهنية بعد مراجعتها والموافقة عليها. المؤهلات والشهادات مدرجة في قسم التعليم."
+      },
+      "community": {
+        "statement": "أؤمن بأن المسيرة المهنية يجب أن تخلق قيمة تتجاوز مكان العمل. أنا ملتزم بالمساهمة الإيجابية في المجتمع الأيرلندي من خلال الاحترام والمشاركة والمسؤولية اليومية.",
+        "intro": "مشاركة مجتمعية حقيقية وتطوّع يُوثّقان مع مرور الوقت.",
+        "emptyTitle": "العطاء يبدأ بالنيّة",
+        "emptyText": "ستُضاف الأنشطة المجتمعية والتطوعية هنا عندما يمكن مشاركتها بدقة وبموافقة المنظمات المعنية."
+      },
+      "objectives": {
+        "intro": "الفصل القادم يتعلق ببناء مسيرة مهنية ذات معنى واستقرار وفائدة للآخرين.",
+        "items": [
+          { "title": "التطور في الأمن والعمليات", "description": "البناء على سنتين من الخبرة الأمنية وتحمل مسؤوليات أكبر داخل المؤسسات الأيرلندية." },
+          { "title": "مواصلة التعلّم", "description": "الاستمرار في التدريب المهني في مجالات السلامة والأمن والرعاية الصحية والمهارات الرقمية." },
+          { "title": "المساهمة في المجتمع الأيرلندي", "description": "أن أكون زميلاً موثوقًا وعضوًا نشطًا ومحترمًا في المجتمع الذي أعيش فيه." },
+          { "title": "بناء مستقبل طويل الأمد في أيرلندا", "description": "تأسيس مسيرة مهنية مستقرة تجمع بين الأمن والخدمة والتطور المستمر." }
+        ]
+      },
+      "cv": {
+        "note": "سيرة ذاتية موجزة ومنسقة بعناية، تحتوي على المعلومات المعتمدة للنشر. يمكن مناقشة المزيد من التفاصيل مباشرة."
+      },
+      "contact": {
+        "intro": "إذا كنت ترغب في مناقشة فرصة أو طرح سؤال أو التواصل ببساطة، سيسعدني أن أسمع منك."
+      }
+    }
+  }
+}
